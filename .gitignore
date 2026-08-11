@@ -1,0 +1,31 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+
+# Streamlit/local secrets
+.streamlit/secrets.toml
+
+# Generated workbooks and archive outputs
+*.xlsx
+*.xlsm
+*.zip
+*.log
+
+# Temporary files
+tmp/
+temp/
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
