@@ -14,6 +14,11 @@ env/
 # Streamlit/local secrets
 .streamlit/secrets.toml
 
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
 # Generated workbooks and archive outputs
 *.xlsx
 *.xlsm
