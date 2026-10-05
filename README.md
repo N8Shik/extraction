@@ -1,6 +1,6 @@
 # Invoice → GST Working Sheet
 
-Uploads one or more THE EVENTORS invoice PDFs, pulls out the fields your GST Working
+Uploads one or more invoice PDFs, pulls out the fields your GST Working
 sheet needs, and writes them into a copy of that workbook — inserting into the right
 month block, recomputing the block's totals, creating a new month block if needed, or
 building a brand-new file if you don't upload one.
